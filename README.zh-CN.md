@@ -236,4 +236,6 @@ function collectCollateral(
 
 *系列第 1 篇。*
 
+**第 2 篇：**[我写了一个 20 轮审计协议的 15 个 PoC，然后一分钱没交](02-audit-saturation-15-pocs.md) —— 审计密度、跨模块假设，以及为什么"没找到"也是一个结果。
+
 *作者 **MirSun**，独立智能合约安全研究员。Cantina KYC 已通过。公开报告、PoC 与判死笔记见 [github.com/sunyanzhong59-prog](https://github.com/sunyanzhong59-prog)。*
