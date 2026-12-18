@@ -236,6 +236,4 @@ function collectCollateral(
 
 *系列第 1 篇。*
 
-*作者 **MirSun**，独立智能合约安全研究员。Cantina KYC 已通过。公开审计方法论数据集：[`sunyanzhong59-prog/smart-contract-audit-methodology`](https://huggingface.co/datasets/sunyanzhong59-prog/smart-contract-audit-methodology)（HuggingFace）。*
-
-*X：[@SunYanzhong61056](https://x.com/SunYanzhong61056) · 欢迎就方法论本身来找我讨论。*
+*作者 **MirSun**，独立智能合约安全研究员。Cantina KYC 已通过。公开报告、PoC 与判死笔记见 [github.com/sunyanzhong59-prog](https://github.com/sunyanzhong59-prog)。*
