@@ -1,4 +1,3 @@
-[02_审计饱和_15个PoC全绿_成品.md](https://github.com/user-attachments/files/36186494/02_._15.PoC._.md)
 # 我写了一个 20 轮审计协议的 15 个 PoC，然后一分钱没交
 
 > 上一篇我砍掉了三个目标，一个字没花。这一篇我下去——下去之后发现，有些池子看起来是海，其实是一口已经被打干了的井。
@@ -198,7 +197,7 @@ adapter 仓库有一处 import 路径变化：`lib/morpho-blue-irm/...` → `lib
 
 20 轮审计的协议，我没找到洞，也没交钱。这个"没找到"不是能力问题，是它确实被打干净了。证据就在上面：`git diff` 能复现的覆盖、15 个能跑通的测试、一条算到 283 年的护栏。
 
-如果你想找一个会"先判死、再下潜"的人帮你看代码，这篇就是我的方法签名。Discord、X 都在文末。
+如果你想找一个会"先判死、再下潜"的人帮你看代码，这篇就是我的方法签名。可核验的公开凭证都在文末。
 
 ---
 
@@ -206,6 +205,6 @@ adapter 仓库有一处 import 路径变化：`lib/morpho-blue-irm/...` → `lib
 
 *系列第 2 篇。第 1 篇：《两小时判死一个 25 万美元目标》*
 
-*作者 MirSun，独立智能合约安全研究员。Cantina KYC 已通过。公开审计方法论数据集：sunyanzhong59-prog/smart-contract-audit-methodology（HuggingFace）。*
+*作者 MirSun，独立智能合约安全研究员。Cantina KYC 已通过。公开报告、PoC 与判死笔记见 GitHub：github.com/sunyanzhong59-prog。*
 
-*X：@SunYanzhong61056 · 欢迎就方法论本身来找我讨论。*
+*欢迎就方法论本身来找我讨论。*
