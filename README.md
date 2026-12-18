@@ -232,6 +232,4 @@ The gates don't keep you out. They make sure that when you go in, it's worth the
 
 *Part 1 of a series.*
 
-*Written by **MirSun**, independent smart contract security researcher. Cantina KYC verified. Public audit methodology dataset: [`sunyanzhong59-prog/smart-contract-audit-methodology`](https://huggingface.co/datasets/sunyanzhong59-prog/smart-contract-audit-methodology) on HuggingFace.*
-
-*X: [@SunYanzhong61056](https://x.com/SunYanzhong61056). Happy to discuss the method itself.*
+*Written by **MirSun**, independent smart contract security researcher. Cantina KYC verified. Public audit reports, PoCs and bounty kill notes: [github.com/sunyanzhong59-prog](https://github.com/sunyanzhong59-prog).*
