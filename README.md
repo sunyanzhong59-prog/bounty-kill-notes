@@ -232,4 +232,6 @@ The gates don't keep you out. They make sure that when you go in, it's worth the
 
 *Part 1 of a series.*
 
+**Part 2:** [I wrote 15 PoCs for a 20-round-audited protocol, then submitted nothing](02-audit-saturation-15-pocs.md) — audit density, cross-module assumptions, and why "no finding" is a result.
+
 *Written by **MirSun**, independent smart contract security researcher. Cantina KYC verified. Public audit reports, PoCs and bounty kill notes: [github.com/sunyanzhong59-prog](https://github.com/sunyanzhong59-prog).*
